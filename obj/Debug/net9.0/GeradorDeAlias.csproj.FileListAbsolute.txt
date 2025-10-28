@@ -1,0 +1,14 @@
+C:\Users\Adriano Achil\GeradorDeAlias\bin\Debug\net9.0\GeradorDeAlias.exe
+C:\Users\Adriano Achil\GeradorDeAlias\bin\Debug\net9.0\GeradorDeAlias.deps.json
+C:\Users\Adriano Achil\GeradorDeAlias\bin\Debug\net9.0\GeradorDeAlias.runtimeconfig.json
+C:\Users\Adriano Achil\GeradorDeAlias\bin\Debug\net9.0\GeradorDeAlias.dll
+C:\Users\Adriano Achil\GeradorDeAlias\bin\Debug\net9.0\GeradorDeAlias.pdb
+C:\Users\Adriano Achil\GeradorDeAlias\obj\Debug\net9.0\GeradorDeAlias.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adriano Achil\GeradorDeAlias\obj\Debug\net9.0\GeradorDeAlias.AssemblyInfoInputs.cache
+C:\Users\Adriano Achil\GeradorDeAlias\obj\Debug\net9.0\GeradorDeAlias.AssemblyInfo.cs
+C:\Users\Adriano Achil\GeradorDeAlias\obj\Debug\net9.0\GeradorDeAlias.csproj.CoreCompileInputs.cache
+C:\Users\Adriano Achil\GeradorDeAlias\obj\Debug\net9.0\GeradorDeAlias.dll
+C:\Users\Adriano Achil\GeradorDeAlias\obj\Debug\net9.0\refint\GeradorDeAlias.dll
+C:\Users\Adriano Achil\GeradorDeAlias\obj\Debug\net9.0\GeradorDeAlias.pdb
+C:\Users\Adriano Achil\GeradorDeAlias\obj\Debug\net9.0\GeradorDeAlias.genruntimeconfig.cache
+C:\Users\Adriano Achil\GeradorDeAlias\obj\Debug\net9.0\ref\GeradorDeAlias.dll
