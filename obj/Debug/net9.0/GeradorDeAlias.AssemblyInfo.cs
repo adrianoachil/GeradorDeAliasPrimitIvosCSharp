@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GeradorDeAlias")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ffdae58cb119d108e3fc1e9bf6eb3d1852cd388")]
 [assembly: System.Reflection.AssemblyProductAttribute("GeradorDeAlias")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GeradorDeAlias")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
